@@ -1,0 +1,39 @@
+/*
+ * Filename: styles.css
+ * 
+ * Description: Main stylesheet for The Great Disabler
+ * WordPress plugin
+ * 
+ * Author: David Logan
+ * Created: 2024-07-25
+ * Last modified: 2024-11-02
+ * 
+ * 
+ * Dependencies: 
+ * - none
+ * 
+ * Notes:
+ * - None
+ *
+ */
+ 
+.tgd-subtitle {
+    font-size: 0.75rem;
+}
+ 
+.checkboxes__comments-wrapper {
+    margin-bottom: 20px;
+}
+
+.checkboxes__comments-title {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.checkbox__wrapper {
+    margin-bottom: 20px;
+}
+
+.checkbox__label-bold {
+    font-weight: bold;
+}
